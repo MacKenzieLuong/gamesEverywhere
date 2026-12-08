@@ -1,0 +1,149 @@
+<!doctype html><html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="GamesEverywhere is a proposed consulting service matching businesses with independent game developers and studios for playful advertising.">
+<meta name="theme-color" content="#183D30">
+<title>Advertising, with a playful side — GamesEverywhere</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body><a class="skip" href="#main">Skip to content</a>
+<header class="header wrap"><a class="brand" href="index.html">GamesEverywhere</a>
+<nav aria-label="Main navigation"><a href="index.html#what-we-do">What we do</a><a href="index.html#idea">The idea</a><a href="index.html#process">Process</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav>
+</header>
+<main id="main">
+<section class="hero wrap">
+<p class="eyebrow">Small business. Big imagination.</p>
+<div class="hero-grid">
+<div>
+<h1>Make them<br>forget the<br><em>skip button.</em></h1>
+<p class="lead">We match businesses with independent game developers and studios to create advertising people can play.</p>
+<a class="button" href="#idea">Explore the idea <span aria-hidden="true">↗</span></a></div>
+<div class="hero-art" aria-hidden="true">
+<div class="art-circle"></div>
+<div class="play-card"><span>A DIFFERENT WAY<br>TO SAY HELLO.</span><svg viewBox="0 0 200 180">
+<path d="M100 150 26 80C-10 30 60 0 100 50 140 0 210 30 174 80Z" fill="#e9b9a3"/>
+<path d="m85 60 45 35-45 35Z" fill="#183d30"/></svg><span>LESS SCROLL. MORE PLAY.</span></div>
+<span class="art-tag">Your brand.<br><i>Their next move.</i></span></div>
+</div>
+<div class="hero-foot"><span>Ideas made for interaction</span><span>Consult · Match · Coordinate</span></div>
+</section>
+<section id="what-we-do" class="service">
+<div class="wrap">
+<div class="section-label"><span>01 / What we do</span><span>A proposed approach</span></div>
+<div class="split">
+<h2>Attention is crowded.<br>Give people a reason<br>to <em>join in.</em></h2>
+<div>
+<p class="lead">A promotion can be something people do, not just something they see.</p>
+<p>We start with your business and shape a playful brief. Then we match the idea with independent developers or studios and coordinate the work. Creator co-design can be part of the plan, too.</p>
+<p class="small">Play is an invitation to engage. It isn’t a promise of clicks, recall or sales.</p>
+</div>
+</div>
+<div class="three service-cards">
+<article><span>01</span>
+<h3>Consult.</h3>
+<p>Turn your goal, audience and context into a clear creative brief.</p>
+</article>
+<article><span>02</span>
+<h3>Match.</h3>
+<p>Identify the independent developer or studio suited to the idea.</p>
+</article>
+<article><span>03</span>
+<h3>Coordinate.</h3>
+<p>Bring the contributors, feedback and launch planning together.</p>
+</article>
+</div>
+</div>
+</section>
+<section id="idea" class="case section">
+<div class="wrap">
+<div class="section-label"><span>02 / The idea</span><span>Proposed experience · Café concept</span></div>
+<div class="section-heading">
+<h2>A small adventure.<br><em>One cup at a time.</em></h2>
+<p>An imagined café experience, not a real client engagement or a completed game. A different business would inspire a different world.</p>
+</div>
+<div class="cafe-world">
+<div class="cafe-heading"><span class="eyebrow">A page from our imagination</span>
+<h3>Coffee & company</h3>
+<p>A little exploring. A little collecting. Something to share.</p>
+</div>
+<div class="concept-grid">
+<article class="map-card"><span class="note-number">01 / Explore</span><img src="assets/cafe-map.svg" width="600" height="390" alt="Illustrated concept map with three fictional café cottages connected by a winding path." loading="lazy">
+<h4>Follow your curiosity.</h4>
+<p>A proposed café map could invite players to explore. This illustration isn’t a real location or a record of visits.</p>
+</article>
+<article class="exchange-card"><span class="note-number">02 / Exchange</span><img src="assets/exchange.svg" width="360" height="200" alt="Two illustrated collectible cards with arrows suggesting a possible stamp exchange." loading="lazy">
+<h4>A little something to swap.</h4>
+<p>Imagine exchanging stamps with another player. It’s a concept feature, not a working exchange or reward system.</p>
+</article>
+</div>
+<div class="journal-section">
+<div class="journal-copy"><span class="note-number">03 / Keep a journal</span>
+<h4>Good things.<br><em>Better together.</em></h4>
+<p>A proposed two-player journal for collecting small discoveries together.</p>
+<p class="small">Try the one-slot stamp toy here. It only places a stamp on this page: no accounts, saved progress or multiplayer.</p>
+<div id="play-controls" hidden>
+<fieldset><legend>Choose your stamp</legend>
+<div class="stamp-options"><label><input type="radio" name="stamp" value="coffee" checked><span><img src="assets/coffee.svg" width="32" height="35" alt="">Coffee</span></label><label><input type="radio" name="stamp" value="flower"><span><img src="assets/flower.svg" width="32" height="35" alt="">Flower</span></label><label><input type="radio" name="stamp" value="treat"><span><img src="assets/treat.svg" width="32" height="35" alt="">Treat</span></label></div>
+</fieldset>
+<div class="actions"><button class="button" id="place" type="button">Place stamp <span aria-hidden="true">↓</span></button><button class="reset" id="reset" type="button">Reset</button></div>
+<p id="status" class="status" role="status" aria-live="polite" aria-atomic="true">Coffee selected. Ready when you are.</p>
+</div>
+<noscript>
+<p class="notice">This is a static journal illustration. Enable JavaScript to try placing a stamp.</p>
+</noscript></div>
+<div class="journal" role="group" aria-label="Illustrated journal with one interactive stamp slot">
+<div class="journal-page"><span class="note-number">The little things</span><img src="assets/coffee.svg" width="110" height="121" alt="Illustrated coffee cup" loading="lazy">
+<p>Take a moment.<br>Make a memory.</p>
+<span class="journal-rule"></span><small>An imagined shared journal</small></div>
+<div class="journal-page"><span class="note-number">Your page</span>
+<h5>A stamp for today.</h5>
+<div id="stamp-slot" class="stamp-slot"><span>Your stamp<br>goes here</span></div>
+<p class="journal-caption">One little mark.<br>A little more play.</p>
+</div>
+</div>
+</div>
+<p class="art-credit">Original concept illustrations · Only the one-slot stamp toy is functional.</p>
+</div>
+</div>
+</section>
+<section id="process" class="section wrap">
+<div class="section-label"><span>03 / The process</span><span>From a brief to a plan for play</span></div>
+<div class="section-heading">
+<h2>Good play starts<br>with <em>a good plan.</em></h2>
+<p>Here’s how a project could take shape. The scope, contributors and review points would be agreed together.</p>
+</div>
+<div class="four process-grid">
+<article><span>01 / Start here</span>
+<h3>Brief</h3>
+<p>Understand the goal, the audience and what you’d like them to do.</p>
+</article>
+<article><span>02 / Find the fit</span>
+<h3>Co-design / match</h3>
+<p>Shape the direction and identify the right contributors. Include paid creator co-design when agreed.</p>
+</article>
+<article><span>03 / Make it playable</span>
+<h3>Build</h3>
+<p>The selected developer or studio builds and tests. GamesEverywhere coordinates reviews.</p>
+</article>
+<article><span>04 / Think ahead</span>
+<h3>Launch</h3>
+<p>Plan distribution from the beginning, then agree hosting, support and any reporting.</p>
+</article>
+</div>
+</section>
+<section class="closing">
+<div class="wrap split">
+<h2>Different businesses.<br><em>Playful possibilities.</em></h2>
+<div>
+<p>We’re a proposed consulting and coordination service. The right idea starts with understanding your world.</p>
+<a class="text-link" href="about.html">Meet the approach <span aria-hidden="true">↗</span></a></div>
+</div>
+</section>
+</main>
+<footer class="wrap footer"><a class="brand" href="index.html">GamesEverywhere</a>
+<p>A little more play. A different way to advertise.</p>
+<a href="about.html">About</a><a href="contact.html">Contact preview</a><span>Concept website · Not yet launched</span></footer>
+</body>
+</html>
